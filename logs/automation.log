@@ -1,0 +1,22 @@
+2026-04-23 17:29:11 INFO  BaseClass:25 - Initializing suite level setup
+2026-04-23 17:29:13 INFO  Test_CSV_ReadWrite:24 - Product : Step and Repeat Banners, Product URL : https://www.bannerbuzz.com/step-and-repeat-banners/p
+2026-04-23 17:29:13 INFO  CommonUtility:52 - Navigating to URL: https://www.bannerbuzz.com/step-and-repeat-banners/p
+2026-04-23 17:29:23 INFO  ProductDetailsPage:106 - Product price : 6.99
+2026-04-23 17:29:23 INFO  CSVFileUtility:85 - Header : [Product]
+2026-04-23 17:29:23 INFO  CSVFileUtility:85 - Header : [Product_URL]
+2026-04-23 17:29:23 INFO  CSVFileUtility:85 - Header : [Product_Price (in $)]
+2026-04-23 17:29:24 INFO  BaseClass:42 - Browser closed
+2026-04-23 17:29:25 INFO  Test_CSV_ReadWrite:24 - Product : Feather Flags, Product URL : https://www.bannerbuzz.com/feather-flags/p
+2026-04-23 17:29:25 INFO  CommonUtility:52 - Navigating to URL: https://www.bannerbuzz.com/feather-flags/p
+2026-04-23 17:29:35 INFO  ProductDetailsPage:106 - Product price : 35.99
+2026-04-23 17:29:35 INFO  CSVFileUtility:85 - Header : [Product]
+2026-04-23 17:29:35 INFO  CSVFileUtility:85 - Header : [Product_URL]
+2026-04-23 17:29:35 INFO  CSVFileUtility:85 - Header : [Product_Price (in $)]
+2026-04-23 17:29:36 INFO  BaseClass:42 - Browser closed
+2026-04-23 17:29:37 INFO  Test_CSV_ReadWrite:24 - Product : Trade Show Canopy Kit, Product URL : https://www.bannerbuzz.com/trade-show-canopy-kit/p
+2026-04-23 17:29:37 INFO  CommonUtility:52 - Navigating to URL: https://www.bannerbuzz.com/trade-show-canopy-kit/p
+2026-04-23 17:29:47 INFO  ProductDetailsPage:106 - Product price : 1700.00
+2026-04-23 17:29:47 INFO  CSVFileUtility:85 - Header : [Product]
+2026-04-23 17:29:47 INFO  CSVFileUtility:85 - Header : [Product_URL]
+2026-04-23 17:29:47 INFO  CSVFileUtility:85 - Header : [Product_Price (in $)]
+2026-04-23 17:29:48 INFO  BaseClass:42 - Browser closed
