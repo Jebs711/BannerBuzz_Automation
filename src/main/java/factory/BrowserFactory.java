@@ -13,11 +13,11 @@ import org.openqa.selenium.ie.InternetExplorerDriver;
 import org.openqa.selenium.ie.InternetExplorerOptions;
 import org.openqa.selenium.remote.RemoteWebDriver;
 
+import capabilities.BrowserStackCapabilities;
+import capabilities.ChromeCapabilities;
+import capabilities.FFCapabilities;
+import capabilities.IECapabilities;
 import constants.Browser;
-import implCapabilities.BrowserStackCapabilities;
-import implCapabilities.ChromeCapabilities;
-import implCapabilities.FFCapabilities;
-import implCapabilities.IECapabilities;
 import utility.LoggerUtility;
 import utility.ResourceUtility;
 

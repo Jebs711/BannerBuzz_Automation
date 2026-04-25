@@ -9,7 +9,7 @@ import pageObjects.ProductDetailsPage;
 
 public class Test_InspirationalNeonSign_Purchase extends BaseClass {
 	
-	@Test
+	@Test(groups= {"NeonSignPurchaseTest","ProductPurchaseTests"})
 	public void verifyInspirationalNeonSignEndToEndPurchase() {
 		
 		HomePage homePage = new HomePage(driver);

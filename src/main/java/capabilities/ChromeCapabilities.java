@@ -1,4 +1,4 @@
-package implCapabilities;
+package capabilities;
 
 import java.util.HashMap;
 import java.util.Map;

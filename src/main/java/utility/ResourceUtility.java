@@ -23,4 +23,9 @@ public class ResourceUtility {
 		return ConfigReader.getPropertyValue("wait.timeout");
 	}
 	
+	
+	public static String getExtentReportPath() {
+		return ConfigReader.getPropertyValue("extent.reports.path") + "\\Automation_Report_" + CommonUtility.getCurrentDateAndTime() + ".html";
+	}
+	
 }

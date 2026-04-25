@@ -1,4 +1,4 @@
-package implCapabilities;
+package capabilities;
 
 import org.openqa.selenium.MutableCapabilities;
 import org.openqa.selenium.ie.InternetExplorerOptions;

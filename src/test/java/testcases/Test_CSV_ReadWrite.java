@@ -6,6 +6,7 @@
 package testcases;
 
 import org.apache.logging.log4j.Logger;
+import org.testng.Assert;
 import org.testng.annotations.Test;
 
 import base.BaseClass;
@@ -18,8 +19,9 @@ public class Test_CSV_ReadWrite extends BaseClass {
 	
 	private static final Logger log = LoggerUtility.getLogger(Test_CSV_ReadWrite.class);
 	
-	@Test(dataProvider = "ProductDetailsCSV",dataProviderClass = CustomDataProvider.class)
-	public void readCSV(int rowNum, String product, String productURL) {
+	
+	@Test(dataProvider = "ProductDetailsCSV",dataProviderClass = CustomDataProvider.class,groups = {"CSVReadWriteTest","ReadWriteTests"})
+	public void readCSVAndWriteBackProductPrice(int rowNum, String product, String productURL) {
 		
 		log.info("Product : "+ product + ", Product URL : "+productURL);
 		ProductDetailsPage productDetails = new ProductDetailsPage(driver);

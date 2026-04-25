@@ -10,8 +10,8 @@ import pageObjects.ProductListingPage;
 
 public class Test_WindowSign_Purchase extends BaseClass {
 	
-	@Test
-	public void verifyInspirationalNeonSignEndToEndPurchase() {
+	@Test(groups= {"WindowSignPurchaseTest","ProductPurchaseTests"})
+	public void verifyWindowSignEndToEndPurchase() {
 		
 		HomePage homePage = new HomePage(driver);
 		homePage.navigateToHomePage();

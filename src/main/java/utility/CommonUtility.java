@@ -16,20 +16,28 @@
 
 package utility;
 
+import java.io.File;
+import java.io.IOException;
+import java.text.DateFormat;
+import java.text.SimpleDateFormat;
 import java.time.Duration;
 import java.util.ArrayList;
+import java.util.Date;
 import java.util.List;
 import java.util.Set;
 
 import org.apache.logging.log4j.Logger;
 import org.openqa.selenium.By;
 import org.openqa.selenium.JavascriptExecutor;
+import org.openqa.selenium.OutputType;
+import org.openqa.selenium.TakesScreenshot;
 import org.openqa.selenium.TimeoutException;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebDriverException;
 import org.openqa.selenium.WebElement;
 import org.openqa.selenium.WindowType;
 import org.openqa.selenium.interactions.Actions;
+import org.openqa.selenium.io.FileHandler;
 import org.openqa.selenium.support.ui.ExpectedCondition;
 import org.openqa.selenium.support.ui.ExpectedConditions;
 import org.openqa.selenium.support.ui.WebDriverWait;
@@ -415,6 +423,14 @@ public class CommonUtility {
 	    waitForSecond(1);
 	}
 	
+	
+	public static void getCurrentDataAndTime() {
+		
+		
+		
+		
+	}
+	
 		
 	public static void waitForSecond(double seconds)
 	{	
@@ -446,6 +462,14 @@ public class CommonUtility {
 		{
 			log.error("Thread interrupted while waiting for {} ms", milliSeconds, e);
 		}
+	}
+	
+	
+	public static String getCurrentDateAndTime() {
+		
+		Date today = new Date();
+		DateFormat df = new SimpleDateFormat("HH-mm-ss_dd_MM_yy");
+		return df.format(today);
 	}
 	
 	
@@ -549,6 +573,25 @@ public class CommonUtility {
     	JavascriptExecutor js = (JavascriptExecutor) BrowserFactory.getDriver();
     	js.executeScript("arguments[0].click();",element);
     }
+    
+    
+    public static String captureVisibleViewportScreenshotInBase64(WebDriver driver) {
+    	
+    	TakesScreenshot ts = (TakesScreenshot) driver;
+    	String base64 = ts.getScreenshotAs(OutputType.BASE64);
+    	return base64;	
+    }
+    
+    
+    public static void captureVisibleViewportScreenshot(WebDriver driver) {
+    	
+    	TakesScreenshot ts = (TakesScreenshot) driver;
+    	File source = ts.getScreenshotAs(OutputType.FILE);
+    	try {
+			FileHandler.copy(source, new File(System.getProperty("user.dir")+"\\Screenshots"));
+		} catch (IOException e) {
+			throw new RuntimeException("IO Exception ocuured while copying file", e);
+		}
+    }
         
-
 }

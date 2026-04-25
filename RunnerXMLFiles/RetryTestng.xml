@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="AllTestSuite">
+
+	<listeners>
+
+		<listener class-name="listeners.AnnotationTransformer"></listener>
+		<listener class-name="listeners.ExtentITestListener"></listener>
+
+	</listeners>
+
+	<test name="AllTests" parallel="classes" thread-count="4">
+
+		<classes>
+
+			<class name="testcases.Test_CSV_ReadWrite" />
+			<class name="testcases.Test_InspirationalNeonSign_Purchase" />
+			<class name="testcases.Test_WindowSign_Purchase" />
+			<class name="testcases.Test_Excel_ReadWrite" />
+			<class name="testcases.Test_AnnotationTransformerDemo" />
+
+		</classes>
+	</test>
+</suite>

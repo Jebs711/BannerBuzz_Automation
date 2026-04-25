@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="WindowSignPurchaseTestOnly">
+	<test name="WindowSignPurchaseTest">
+
+		<groups>
+			<run>
+				<include name="WindowSignPurchaseTest"></include>
+			</run>
+		</groups>
+
+
+		<classes>
+
+			<class name="testcases.Test_CSV_ReadWrite" />
+			<class name="testcases.Test_InspirationalNeonSign_Purchase" />
+			<class name="testcases.Test_WindowSign_Purchase" />
+			<class name="testcases.Test_Excel_ReadWrite" />
+
+		</classes>
+
+	</test>
+</suite>
