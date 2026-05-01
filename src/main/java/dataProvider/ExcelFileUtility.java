@@ -8,6 +8,7 @@ import java.io.IOException;
 
 import org.apache.logging.log4j.Logger;
 import org.apache.poi.ss.usermodel.CellType;
+import org.apache.poi.ss.usermodel.Row;
 import org.apache.poi.xssf.usermodel.XSSFCell;
 import org.apache.poi.xssf.usermodel.XSSFRow;
 import org.apache.poi.xssf.usermodel.XSSFSheet;
@@ -96,9 +97,10 @@ public class ExcelFileUtility {
 		
 		XSSFRow header = sheet.getRow(0);
 		
-		for(int i=0;i<header.getPhysicalNumberOfCells();i++) {
+		for(int i=0;i<header.getLastCellNum();i++) {
 			
-			if(header.getCell(i).getStringCellValue().equals(columnName)) {
+			XSSFCell cell = header.getCell(i);
+			if(cell.getStringCellValue().equals(columnName)) {
 				return i;
 			}
 		}
@@ -106,7 +108,8 @@ public class ExcelFileUtility {
 	}
 
 	
-	public static void writeProductPrice(String price, int rowNum) {
+	
+public static void writeProductPrice(String price, int rowNum) {
 		
 		try (FileInputStream fis = new FileInputStream(new File(DataProviderConstants.ExcelConstants.EXCEL_FILE_PATH));
 			 XSSFWorkbook wb = new XSSFWorkbook(fis)) {
@@ -140,6 +143,7 @@ public class ExcelFileUtility {
 				throw new RuntimeException("IO exception occured while reading excel file", e);
 			}
 	}	
+
 	
 	
 	public static void writeToExcel(String sheetName, String value, int rowNum, int columnNum) {
@@ -174,6 +178,7 @@ public class ExcelFileUtility {
 			throw new RuntimeException("IO exception occured while reading excel file", e);
 		}
 	}
+	
 	
 	
 	public static void setCellValue(XSSFCell cell, Object value) {

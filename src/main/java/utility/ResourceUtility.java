@@ -28,4 +28,10 @@ public class ResourceUtility {
 		return ConfigReader.getPropertyValue("extent.reports.path") + "\\Automation_Report_" + CommonUtility.getCurrentDateAndTime() + ".html";
 	}
 	
+	
+	public static String getApplicationModule() {
+		return ConfigReader.getPropertyValue("application.test.module");
+	}
+	
+	
 }

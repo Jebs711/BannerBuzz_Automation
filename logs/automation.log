@@ -1,115 +1,20 @@
-2026-04-24 22:59:16 INFO  BaseClass:25 - Initializing suite level setup
-2026-04-24 22:59:16 INFO  ExtentITestListener:30 - Test Suite Started : AllTests
-2026-04-24 22:59:21 INFO  Test_CSV_ReadWrite:26 - Product : Step and Repeat Banners, Product URL : https://www.bannerbuzz.com/step-and-repeat-banners/p
-2026-04-24 22:59:21 INFO  CommonUtility:60 - Navigating to URL: https://www.bannerbuzz.com/step-and-repeat-banners/p
-2026-04-24 22:59:21 INFO  HomePage:54 - Application URL : https://www.bannerbuzz.com/
-2026-04-24 22:59:21 INFO  CommonUtility:60 - Navigating to URL: https://www.bannerbuzz.com/
-2026-04-24 22:59:21 INFO  HomePage:54 - Application URL : https://www.bannerbuzz.com/
-2026-04-24 22:59:21 INFO  CommonUtility:60 - Navigating to URL: https://www.bannerbuzz.com/
-2026-04-24 22:59:24 INFO  Test_Excel_ReadWrite:20 - Product : Step and Repeat Banners, Product URL : https://www.bannerbuzz.com/step-and-repeat-banners/p
-2026-04-24 22:59:24 INFO  CommonUtility:60 - Navigating to URL: https://www.bannerbuzz.com/step-and-repeat-banners/p
-2026-04-24 22:59:57 WARN  ExtentITestListener:69 - Test Failed -> Retrying: readCSVAndWriteBackProductPrice
-2026-04-24 23:00:03 INFO  HomePage:59 - Select country popup closed
-2026-04-24 23:00:03 INFO  ProductDetailsPage:106 - Product price : 6.99
-2026-04-24 23:00:04 INFO  ExtentITestListener:58 - Test Passed : readExcelAndWriteBackProductPrice
-2026-04-24 23:00:06 INFO  HomePage:69 - Product type selected : Inspirational Neon Signs
-2026-04-24 23:00:06 INFO  HomePage:59 - Select country popup closed
-2026-04-24 23:00:08 INFO  HomePage:79 - Product type selected : Window Signs
-2026-04-24 23:00:09 INFO  BaseClass:42 - Browser closed
-2026-04-24 23:00:10 INFO  BaseClass:42 - Browser closed
-2026-04-24 23:00:12 INFO  Test_Excel_ReadWrite:20 - Product : Feather Flags, Product URL : https://www.bannerbuzz.com/feather-flags/p
-2026-04-24 23:00:12 INFO  CommonUtility:60 - Navigating to URL: https://www.bannerbuzz.com/feather-flags/p
-2026-04-24 23:00:17 INFO  Test_CSV_ReadWrite:26 - Product : Step and Repeat Banners, Product URL : https://www.bannerbuzz.com/step-and-repeat-banners/p
-2026-04-24 23:00:17 INFO  CommonUtility:60 - Navigating to URL: https://www.bannerbuzz.com/step-and-repeat-banners/p
-2026-04-24 23:00:25 INFO  HomePage:33 - Product selected from all Window Signs : Die-Cut Opaque Window Decals
-2026-04-24 23:00:25 INFO  HomePage:35 - Parent WindowHandle : 72968CE424C2743C5D651A8A2C441F88
-2026-04-24 23:00:36 INFO  ProductDetailsPage:123 - Product selected from all Inspirational Neon Signs : Nothing Is Impossible Neon Sign
-2026-04-24 23:00:36 INFO  CommonUtility:343 - Number of windows after wait : 2
-2026-04-24 23:00:36 INFO  CommonUtility:383 - Number of Windows found : 2
-2026-04-24 23:00:36 INFO  CommonUtility:384 - First window handle before switch window : 72968CE424C2743C5D651A8A2C441F88
-2026-04-24 23:00:36 INFO  CommonUtility:386 - After switch active window handle : DD9E20409D46CD38B70283BE785C30CF
-2026-04-24 23:00:45 INFO  ProductDetailsPage:129 - Size selected : Large
-2026-04-24 23:00:47 INFO  ProductDetailsPage:133 - Backboard selected : Cut to Letters
-2026-04-24 23:00:53 INFO  ProductDetailsPage:137 - Mounting selected : Hanging Cable
-2026-04-24 23:00:56 INFO  ProductDetailsPage:141 - Power Adapter selected : UK 230V
-2026-04-24 23:00:58 INFO  ProductDetailsPage:106 - Product price : 35.99
-2026-04-24 23:00:58 INFO  ExtentITestListener:58 - Test Passed : readExcelAndWriteBackProductPrice
-2026-04-24 23:00:59 INFO  ProductDetailsPage:145 - Waterproof? : Yes
-2026-04-24 23:00:59 INFO  ProductDetailsPage:208 - Product is ready to Add to cart
-2026-04-24 23:01:12 INFO  BaseClass:42 - Browser closed
-2026-04-24 23:01:12 WARN  ExtentITestListener:69 - Test Failed -> Retrying: readCSVAndWriteBackProductPrice
-2026-04-24 23:01:15 INFO  Test_Excel_ReadWrite:20 - Product : Trade Show Canopy Kit, Product URL : https://www.bannerbuzz.com/trade-show-canopy-kit/p
-2026-04-24 23:01:15 INFO  CommonUtility:60 - Navigating to URL: https://www.bannerbuzz.com/trade-show-canopy-kit/p
-2026-04-24 23:01:18 INFO  BaseClass:42 - Browser closed
-2026-04-24 23:01:22 INFO  Test_CSV_ReadWrite:26 - Product : Step and Repeat Banners, Product URL : https://www.bannerbuzz.com/step-and-repeat-banners/p
-2026-04-24 23:01:22 INFO  CommonUtility:60 - Navigating to URL: https://www.bannerbuzz.com/step-and-repeat-banners/p
-2026-04-24 23:01:26 INFO  ProductDetailsPage:220 - Quantity is increased to : 2
-2026-04-24 23:01:38 INFO  ProductDetailsPage:220 - Quantity is increased to : 3
-2026-04-24 23:01:50 ERROR ExtentITestListener:90 - Test failed : readCSVAndWriteBackProductPrice
-2026-04-24 23:01:50 ERROR ExtentITestListener:91 - Failure Reason : java.lang.AssertionError: expected [true] but found [false]
-2026-04-24 23:01:50 INFO  ExtentITestListener:95 - Driver in listener : ChromeDriver: chrome on windows (013b2c43a31edd243f8e78b3265fadff)
-2026-04-24 23:01:50 INFO  ProductDetailsPage:220 - Quantity is increased to : 4
-2026-04-24 23:01:50 INFO  ExtentITestListener:106 - Attaching screenshot to HTML file 
-2026-04-24 23:01:53 INFO  ProductDetailsPage:106 - Product price : 1700.00
-2026-04-24 23:01:54 INFO  ExtentITestListener:58 - Test Passed : readExcelAndWriteBackProductPrice
-2026-04-24 23:01:54 INFO  ProductDetailsPage:220 - Quantity is increased to : 5
-2026-04-24 23:01:54 INFO  ProductDetailsPage:224 - Clicked on Go To Cart button
-2026-04-24 23:01:55 INFO  BaseClass:42 - Browser closed
-2026-04-24 23:01:57 INFO  Test_CSV_ReadWrite:26 - Product : Feather Flags, Product URL : https://www.bannerbuzz.com/feather-flags/p
-2026-04-24 23:01:57 INFO  CommonUtility:60 - Navigating to URL: https://www.bannerbuzz.com/feather-flags/p
-2026-04-24 23:02:03 INFO  CheckOutPage:32 - Clicked on Proceed to Checkout button
-2026-04-24 23:02:06 INFO  BaseClass:42 - Browser closed
-2026-04-24 23:02:09 INFO  Test_AnnotationTransformerDemo:19 - This is IAnnotationTransformer Demo Test
-2026-04-24 23:02:09 WARN  ExtentITestListener:69 - Test Failed -> Retrying: demoTest
-2026-04-24 23:02:11 INFO  BaseClass:42 - Browser closed
-2026-04-24 23:02:13 INFO  Test_AnnotationTransformerDemo:19 - This is IAnnotationTransformer Demo Test
-2026-04-24 23:02:13 WARN  ExtentITestListener:69 - Test Failed -> Retrying: demoTest
-2026-04-24 23:02:14 INFO  CheckOutPage:37 - Order is placed sucessfully
-2026-04-24 23:02:14 INFO  ExtentITestListener:58 - Test Passed : verifyInspirationalNeonSignEndToEndPurchase
-2026-04-24 23:02:15 INFO  BaseClass:42 - Browser closed
-2026-04-24 23:02:17 INFO  Test_AnnotationTransformerDemo:19 - This is IAnnotationTransformer Demo Test
-2026-04-24 23:02:17 ERROR ExtentITestListener:90 - Test failed : demoTest
-2026-04-24 23:02:17 ERROR ExtentITestListener:91 - Failure Reason : java.lang.AssertionError: Condition Failed Intentionally. expected [true] but found [false]
-2026-04-24 23:02:17 INFO  ExtentITestListener:95 - Driver in listener : ChromeDriver: chrome on windows (d9b4eeb11eb3534debd480b8ac96ea3f)
-2026-04-24 23:02:17 INFO  ExtentITestListener:106 - Attaching screenshot to HTML file 
-2026-04-24 23:02:18 INFO  BaseClass:42 - Browser closed
-2026-04-24 23:02:20 INFO  BaseClass:42 - Browser closed
-2026-04-24 23:02:21 INFO  ProductDetailsPage:208 - Product is ready to Add to cart
-2026-04-24 23:02:30 WARN  ExtentITestListener:69 - Test Failed -> Retrying: readCSVAndWriteBackProductPrice
-2026-04-24 23:02:30 INFO  BaseClass:42 - Browser closed
-2026-04-24 23:02:32 INFO  ProductDetailsPage:220 - Quantity is increased to : 2
-2026-04-24 23:02:32 INFO  Test_CSV_ReadWrite:26 - Product : Feather Flags, Product URL : https://www.bannerbuzz.com/feather-flags/p
-2026-04-24 23:02:32 INFO  CommonUtility:60 - Navigating to URL: https://www.bannerbuzz.com/feather-flags/p
-2026-04-24 23:02:34 INFO  ProductDetailsPage:220 - Quantity is increased to : 3
-2026-04-24 23:02:37 INFO  ProductDetailsPage:220 - Quantity is increased to : 4
-2026-04-24 23:02:41 INFO  ProductDetailsPage:220 - Quantity is increased to : 5
-2026-04-24 23:02:41 INFO  ProductDetailsPage:224 - Clicked on Go To Cart button
-2026-04-24 23:02:45 WARN  ExtentITestListener:69 - Test Failed -> Retrying: readCSVAndWriteBackProductPrice
-2026-04-24 23:02:46 INFO  BaseClass:42 - Browser closed
-2026-04-24 23:02:48 INFO  Test_CSV_ReadWrite:26 - Product : Feather Flags, Product URL : https://www.bannerbuzz.com/feather-flags/p
-2026-04-24 23:02:48 INFO  CommonUtility:60 - Navigating to URL: https://www.bannerbuzz.com/feather-flags/p
-2026-04-24 23:02:51 INFO  CheckOutPage:32 - Clicked on Proceed to Checkout button
-2026-04-24 23:02:58 INFO  CheckOutPage:37 - Order is placed sucessfully
-2026-04-24 23:02:58 INFO  ExtentITestListener:58 - Test Passed : verifyWindowSignEndToEndPurchase
-2026-04-24 23:03:01 ERROR ExtentITestListener:90 - Test failed : readCSVAndWriteBackProductPrice
-2026-04-24 23:03:01 ERROR ExtentITestListener:91 - Failure Reason : java.lang.AssertionError: expected [true] but found [false]
-2026-04-24 23:03:01 INFO  ExtentITestListener:95 - Driver in listener : ChromeDriver: chrome on windows (c6f4570728482cb9b36d3747233bdc3a)
-2026-04-24 23:03:02 INFO  ExtentITestListener:106 - Attaching screenshot to HTML file 
-2026-04-24 23:03:02 INFO  BaseClass:42 - Browser closed
-2026-04-24 23:03:03 INFO  BaseClass:42 - Browser closed
-2026-04-24 23:03:04 INFO  Test_CSV_ReadWrite:26 - Product : Trade Show Canopy Kit, Product URL : https://www.bannerbuzz.com/trade-show-canopy-kit/p
-2026-04-24 23:03:04 INFO  CommonUtility:60 - Navigating to URL: https://www.bannerbuzz.com/trade-show-canopy-kit/p
-2026-04-24 23:03:18 WARN  ExtentITestListener:69 - Test Failed -> Retrying: readCSVAndWriteBackProductPrice
-2026-04-24 23:03:18 INFO  BaseClass:42 - Browser closed
-2026-04-24 23:03:19 INFO  Test_CSV_ReadWrite:26 - Product : Trade Show Canopy Kit, Product URL : https://www.bannerbuzz.com/trade-show-canopy-kit/p
-2026-04-24 23:03:19 INFO  CommonUtility:60 - Navigating to URL: https://www.bannerbuzz.com/trade-show-canopy-kit/p
-2026-04-24 23:03:37 WARN  ExtentITestListener:69 - Test Failed -> Retrying: readCSVAndWriteBackProductPrice
-2026-04-24 23:03:38 INFO  BaseClass:42 - Browser closed
-2026-04-24 23:03:39 INFO  Test_CSV_ReadWrite:26 - Product : Trade Show Canopy Kit, Product URL : https://www.bannerbuzz.com/trade-show-canopy-kit/p
-2026-04-24 23:03:39 INFO  CommonUtility:60 - Navigating to URL: https://www.bannerbuzz.com/trade-show-canopy-kit/p
-2026-04-24 23:04:01 ERROR ExtentITestListener:90 - Test failed : readCSVAndWriteBackProductPrice
-2026-04-24 23:04:01 ERROR ExtentITestListener:91 - Failure Reason : java.lang.AssertionError: expected [true] but found [false]
-2026-04-24 23:04:01 INFO  ExtentITestListener:95 - Driver in listener : ChromeDriver: chrome on windows (bb4bd85ac5efad8074aca07c4cb2fd9d)
-2026-04-24 23:04:01 INFO  ExtentITestListener:106 - Attaching screenshot to HTML file 
-2026-04-24 23:04:02 INFO  BaseClass:42 - Browser closed
-2026-04-24 23:04:02 INFO  ExtentITestListener:113 - Test Suite Execution finished. Flushing Extent Report
+2026-04-29 11:36:07 INFO  BaseClass:25 - Initializing suite level setup
+2026-04-29 11:36:10 INFO  HomePage:54 - Application URL : https://www.bannerbuzz.com/
+2026-04-29 11:36:10 INFO  CommonUtility:60 - Navigating to URL: https://www.bannerbuzz.com/
+2026-04-29 11:36:19 INFO  HomePage:59 - Select country popup closed
+2026-04-29 11:36:20 INFO  HomePage:69 - Product type selected : Inspirational Neon Signs
+2026-04-29 11:36:32 INFO  ProductDetailsPage:123 - Product selected from all Inspirational Neon Signs : Nothing Is Impossible Neon Sign
+2026-04-29 11:36:34 INFO  ProductDetailsPage:129 - Size selected : Large
+2026-04-29 11:36:35 INFO  ProductDetailsPage:133 - Backboard selected : Cut to Letters
+2026-04-29 11:36:37 INFO  ProductDetailsPage:137 - Mounting selected : Hanging Cable
+2026-04-29 11:36:39 INFO  ProductDetailsPage:141 - Power Adapter selected : UK 230V
+2026-04-29 11:36:40 INFO  ProductDetailsPage:145 - Waterproof? : Yes
+2026-04-29 11:36:40 INFO  ProductDetailsPage:208 - Product is ready to Add to cart
+2026-04-29 11:36:51 INFO  ProductDetailsPage:220 - Quantity is increased to : 2
+2026-04-29 11:36:54 INFO  ProductDetailsPage:220 - Quantity is increased to : 3
+2026-04-29 11:36:56 INFO  ProductDetailsPage:220 - Quantity is increased to : 4
+2026-04-29 11:36:59 INFO  ProductDetailsPage:220 - Quantity is increased to : 5
+2026-04-29 11:36:59 INFO  ProductDetailsPage:224 - Clicked on Go To Cart button
+2026-04-29 11:37:06 INFO  CheckOutPage:32 - Clicked on Proceed to Checkout button
+2026-04-29 11:37:11 INFO  CheckOutPage:37 - Order is placed sucessfully
+2026-04-29 11:37:12 INFO  BaseClass:42 - Browser closed
